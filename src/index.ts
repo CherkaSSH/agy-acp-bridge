@@ -13,6 +13,5 @@ import { streamAntigravityCli } from "./provider";
 export default function agyAcpBridge(pi: ExtensionAPI): void {
 	pi.registerProvider("antigravity-cli", {
 		stream: (model, context, options) => streamAntigravityCli(model as never, context, options),
-		rules: { "prompt-perturbation": true },
 	});
 }
