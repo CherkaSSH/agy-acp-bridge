@@ -1,3 +1,5 @@
+WARNING: USE https://github.com/DeprecatedLuke/oh-my-pi FORK INSTEAD!
+
 # agy-acp-bridge
 
 omp plugin that takes over the stream of omp's built-in `antigravity-cli` provider, which drives Google's official `agy acp` server.
